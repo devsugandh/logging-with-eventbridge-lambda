@@ -1,0 +1,25 @@
+# Example terraform.tfvars file
+# Copy this file to terraform.tfvars and modify the values as needed
+
+aws_region = "us-east-1"
+environment = "dev"
+
+# S3 bucket configuration
+logging_bucket_name = "my-centralized-logs-2024"
+
+# Lambda function configuration
+lambda_function_name = "log-processor"
+lambda_timeout = 300
+lambda_memory_size = 512
+
+# Log retention configuration
+log_retention_days = 365
+
+# Tags for all resources
+tags = {
+  Project     = "CentralizedLogging"
+  ManagedBy   = "Terraform"
+  Environment = "dev"
+  Owner       = "DevOps"
+  CostCenter  = "IT"
+} 
